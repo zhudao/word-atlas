@@ -1,3 +1,5 @@
+> **⏰ FINAL DAY (Ends Tonight — Dec 17, 2026 00:00 UTC+8 / 03:00 AEDT / Dec 16 11:00 EST):** Ciguang iOS v1.2.5 Launch Lifetime Offer ends tonight! [Download Free on App Store](https://apps.apple.com/app/id6827459612) · [Redeem Official 3-Day Free Pro (`WORDATLAS3`)](https://apps.apple.com/redeem?ctx=offercodes&id=6827459612&code=WORDATLAS3)
+
 <div align="center">
 
 <a href="https://0xlei.tech/words/"><img src="docs/assets/cover-v2.jpg" alt="词光 · Word Atlas — an illustrated world of words" width="100%"></a>
@@ -26,6 +28,9 @@
 - [Quizlet & Magoosh IELTS Vocabulary Alternative (2026)](https://api.billswise.cn/app/en/quizlet-magoosh-alternative/)
 - [IELTS Band 7.5–8.0 for Canada Express Entry, Australia PR & UK Visa](https://api.billswise.cn/app/en/ielts-immigration-pr/)
 - [Australia PR (189/190/491) IELTS Band 8 Vocabulary Guide](https://api.billswise.cn/app/en/australia-ielts-pr/)
+- **Australia PTE Academic (79+ Superior English):** [PTE Academic Vocabulary & Collocations Guide](https://api.billswise.cn/app/en/pte-academic-vocabulary/) · [澳洲 PTE 7/8 炸中文专页](https://api.billswise.cn/app/au/pte/)
+- **Sydney & Melbourne Uni / PR Hub:** [澳洲八大与悉尼/墨尔本雅思专页](https://api.billswise.cn/app/au/sydney-melbourne-ielts/)
+- **Canada / UK / US High-Score Guides:** [Canada Express Entry CLB 9](https://api.billswise.cn/app/en/canada-express-entry-ielts/) · [UK Universities & UKVI IELTS](https://api.billswise.cn/app/en/uk-universities-ielts-oet/) · [US TOEFL / Grad School Vocab](https://api.billswise.cn/app/en/usa-toefl-gre-grad-vocab/)
 
 [![Follow @yangleiocx3](https://img.shields.io/badge/Follow_me-@yangleiocx3-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/yangleiocx3)
 
@@ -171,3 +176,9 @@ For academic or curriculum citations, see [CITATION.cff](CITATION.cff).
 Made by [@designfuchen](https://github.com/designfuchen). Follow the build on [X · @yangleiocx3](https://x.com/yangleiocx3).
 
 If Word Atlas helps you, consider starring the repository or sharing it with another learner.
+
+- **New Zealand Skilled Migrant & Uni IELTS:** [New Zealand IELTS & PTE Vocabulary Guide](https://api.billswise.cn/app/en/new-zealand-ielts-pr/)
+
+- **Targeted Exam Guides:** [PTE Reading FIB Collocations](https://api.billswise.cn/app/en/pte-reading-fill-in-the-blanks/) · [IELTS Writing Task 2 Band 7.5–8.5](https://api.billswise.cn/app/en/ielts-writing-task-2-vocabulary/) · [Australia AHPRA / UK NMC Healthcare IELTS & OET](https://api.billswise.cn/app/en/oet-ielts-healthcare-australia/)
+
+- **Verified Creator Profile:** [Google Search Profile (@yangleiocx3)](https://profile.google/@yangleiocx3)

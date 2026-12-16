@@ -1,3 +1,5 @@
+> **⏰ 最後 15 小時（今晚 2026-12-17 00:00 結束）：** 詞光 iOS v1.2.5 上線限時終身方案今晚零點截止！[App Store 立即下載](https://apps.apple.com/tw/app/id6827459612) · [一鍵兌換官方 3 天免費 Pro（WORDATLAS3）](https://apps.apple.com/redeem?ctx=offercodes&id=6827459612&code=WORDATLAS3)
+
 <div align="center">
 
 <a href="https://0xlei.tech/words/"><img src="docs/assets/cover-v2.jpg" alt="詞光 Word Atlas — 一字一畫，點亮雅思" width="100%"></a>
@@ -36,3 +38,7 @@ Metal 3D 詞光星圖 · 7,298 字一字一畫 · 14,596 句英美音例句 · A
 
 - 程式碼：MIT License（[LICENSE](LICENSE)）
 - 詞庫資料集：CC BY 4.0（[CONTENT_LICENSE.md](CONTENT_LICENSE.md)）
+
+- **澳洲留學 / 技術移民 / PTE 專頁**：[澳洲 IELTS / PTE 高分單字攻略（繁體中文）](https://api.billswise.cn/app/tw/australia-ielts-pr/)
+
+- **開發者官方認證主頁**：[Google Search Profile (@yangleiocx3)](https://profile.google/@yangleiocx3) · [DEV Community](https://dev.to/ciguang_app)

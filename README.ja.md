@@ -1,3 +1,5 @@
+> **⏰ 最終日（今夜 2026-12-17 01:00 JST 終了）：** 詞光 iOS v1.2.5 リリース記念の買い切り特価は今夜終了します！[App Store で無料ダウンロード](https://apps.apple.com/jp/app/id6827459612) · [公式3日間無料Proコード `WORDATLAS3`](https://apps.apple.com/redeem?ctx=offercodes&id=6827459612&code=WORDATLAS3)
+
 <div align="center">
 
 <a href="https://0xlei.tech/words/"><img src="docs/assets/cover-v2.jpg" alt="詞光 Word Atlas — イラストで覚える IELTS 英単語" width="100%"></a>
@@ -43,3 +45,7 @@ Metal 3D ワード星空 · 7,298 語専用イラスト · 14,596 件の英米�
 
 - コード：MIT License（[LICENSE](LICENSE)）
 - 単語データセット：CC BY 4.0（[CONTENT_LICENSE.md](CONTENT_LICENSE.md)）
+
+- **オーストラリア留学・ワーホリ専用ガイド**: [オーストラリア IELTS / PTE イラスト英単語対策（日本語）](https://api.billswise.cn/app/ja/australia-ielts-working-holiday/)
+
+- **開発者公式プロフィール**：[Google Search Profile (@yangleiocx3)](https://profile.google/@yangleiocx3) · [Zenn 技術記事](https://zenn.dev/ciguang_app)

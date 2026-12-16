@@ -1,3 +1,5 @@
+> **⏰ 最后 15 小时（今晚 2026-12-17 00:00 结束）：** 词光 iOS v1.2.5 上线限时终身买断特惠今晚零点截止（结束后恢复常规终身价）！[App Store 立即下载](https://apps.apple.com/app/id6827459612) · [一键兑换官方 3 天免费 Pro（WORDATLAS3）](https://apps.apple.com/redeem?ctx=offercodes&id=6827459612&code=WORDATLAS3)
+
 <div align="center">
 
 <a href="https://0xlei.tech/words/"><img src="docs/assets/cover-v2.jpg" alt="词光 Word Atlas — 一词一画，点亮雅思" width="100%"></a>
@@ -18,6 +20,8 @@
 <br>
 
 **词光 iOS 原生 App 已上架 App Store**：3D Metal 词光星图 · 7,298 词一词一画 · 原版书与 AI 雅思口语写作 · 支持导入网页版进度<br>[App Store 免费下载](https://apps.apple.com/app/id6827459612)　/　[**领取 3 天 Pro 官方体验码 `WORDATLAS3`**](https://apps.apple.com/redeem?ctx=offercodes&id=6827459612&code=WORDATLAS3)　/　[简体中文](https://api.billswise.cn/app/)　/　[繁體中文](https://api.billswise.cn/app/tw/)　/　[English](https://api.billswise.cn/app/en/)　/　[日本語](https://api.billswise.cn/app/ja/)　/　[한국어](https://api.billswise.cn/app/ko/)　/　[澳洲专页](https://api.billswise.cn/app/au/)
+- **澳洲专项直达**：[澳洲雅思 7/8 炸专页](https://api.billswise.cn/app/au/) · [澳洲 PTE 7/8 炸高频搭配专页](https://api.billswise.cn/app/au/pte/) · [悉尼/墨尔本澳洲八大留学生专页](https://api.billswise.cn/app/au/sydney-melbourne-ielts/)
+- **加/英/美高分备考**：[Canada Express Entry CLB 9](https://api.billswise.cn/app/en/canada-express-entry-ielts/) · [UK Russell Group IELTS](https://api.billswise.cn/app/en/uk-universities-ielts-oet/) · [US TOEFL / Grad Vocab](https://api.billswise.cn/app/en/usa-toefl-gre-grad-vocab/)
 
 > **限时上线特惠倒计时（截至北京时间 2026 年 12 月 17 日 0:00）**：iOS 端终身 Pro 买断现享上线特惠价，12 月 17 日起恢复常规终身价（¥498 / $199.99）；也可先用官方码 `WORDATLAS3` 免费体验 3 天完整 Pro。
 
@@ -217,3 +221,7 @@ b2_environment = [w for w in words if w["cefr"] == "B2" and w["topic"] == "envir
 由 [@designfuchen](https://github.com/designfuchen) 制作。产品进展与制作过程见 [X · @yangleiocx3](https://x.com/yangleiocx3)。
 
 如果词光对你有用，欢迎 Star，或把它分享给正在学英语的朋友。
+
+- **澳洲在职高分专页**：[澳洲护士 AHPRA / 会计 CPA / 工程 EA 职业评估雅思与 PTE 专页](https://api.billswise.cn/app/au/nursing-accounting-engineering-ielts/) · [PTE Reading FIB 搭配](https://api.billswise.cn/app/en/pte-reading-fill-in-the-blanks/) · [IELTS Writing Task 2](https://api.billswise.cn/app/en/ielts-writing-task-2-vocabulary/)
+
+- **开发者官方认证主页**：[Google Search Profile (@yangleiocx3)](https://profile.google/@yangleiocx3)
